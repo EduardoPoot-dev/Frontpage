@@ -1,4 +1,4 @@
-## Front Page
+# Front Page
 
 FrontPage es una plataforma digital diseñada para la creación y gestión de contenido tipo blog. Para construir esta aplicación, seleccioné tecnologías modernas que permiten un equilibrio entre rapidez y robustez:
 
@@ -6,7 +6,7 @@ FrontPage es una plataforma digital diseñada para la creación y gestión de co
 
 - Prisma & PostgreSQL: Para manejar la información, utilicé una base de datos relacional. Esto es fundamental en un blog, ya que los autores, los artículos y los comentarios están conectados entre sí de formas complejas.
 
-# Funcionalidades Principales 
+## Funcionalidades Principales 
 
 - La aplicación cuenta con todas las herramientas necesarias para gestionar una comunidad de escritores:
 
@@ -21,7 +21,7 @@ FrontPage es una plataforma digital diseñada para la creación y gestión de co
 - Opción para que los usuarios guarden sus publicaciones favoritas y las consulten fácilmente más tarde.
 
 
-# Montar app en dev
+## Montar app en dev
 
 1. Instalar node modules ```npm install```
 2. Renombrar .env.template a .env y añadir variables de entorno
