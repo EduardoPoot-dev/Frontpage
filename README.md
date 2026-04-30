@@ -1,36 +1,31 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+## Front Page
 
-## Getting Started
+FrontPage es una plataforma digital diseñada para la creación y gestión de contenido tipo blog. Para construir esta aplicación, seleccioné tecnologías modernas que permiten un equilibrio entre rapidez y robustez:
 
-First, run the development server:
+- Next.js: Elegido para agilizar el proceso de desarrollo. Esta herramienta permite que la navegación entre páginas sea instantánea y que la aplicación esté lista para crecer fácilmente en el futuro.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- Prisma & PostgreSQL: Para manejar la información, utilicé una base de datos relacional. Esto es fundamental en un blog, ya que los autores, los artículos y los comentarios están conectados entre sí de formas complejas.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+# Funcionalidades Principales 
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- La aplicación cuenta con todas las herramientas necesarias para gestionar una comunidad de escritores:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Registro: Creación de cuentas nuevas de forma sencilla.
 
-## Learn More
+- Inicio de Sesión: Acceso seguro para usuarios existentes.
 
-To learn more about Next.js, take a look at the following resources:
+- Gestión de Blogs: Permite crear, visualizar, editar o eliminar el espacio principal del autor.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Gestión de Publicaciones: Los usuarios pueden redactar nuevos artículos, actualizar los actuales o borrarlos cuando lo deseen.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Opción para que los usuarios guarden sus publicaciones favoritas y las consulten fácilmente más tarde.
 
-## Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+# Montar app en dev
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Instalar node modules ```npm install```
+2. Renombrar .env.template a .env y añadir variables de entorno
+3. Generar prisma client ```npx prisma generate```
+4. Realizar migración de prisma ```npx prisma migrate dev```
+5. Ejecutar seed ```npm run seed```
+6. Ejecutar ```npm run dev```
